@@ -10,6 +10,7 @@ Source0:        https://github.com/yadm-dev/yadm/archive/refs/tags/%{version}.ta
 
 Requires:       bash
 Requires:       git-core
+BuildRequires:  git-core
 
 %description
 yadm is a tool for managing a collection of files across multiple computers,
