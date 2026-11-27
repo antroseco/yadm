@@ -9,7 +9,7 @@ URL:            https://yadm.io
 Source0:        https://github.com/yadm-dev/yadm/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 
 Requires:       bash
-Requires:       git
+Requires:       git-core
 
 %description
 yadm is a tool for managing a collection of files across multiple computers,
